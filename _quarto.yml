@@ -23,3 +23,7 @@ format:
   html:
     theme: cosmo
     toc: false
+    include-in-header:
+      text: |
+        <script data-goatcounter="https://ctg-blog.goatcounter.com/count"
+                async src="https://gc.zgo.at/count.js"></script>
