@@ -1,0 +1,24 @@
+---
+title: "Imprint"
+---
+
+## Impressum (§ 5 DDG, § 18 MStV)
+
+Ihsan Enis Olgac\
+Ingeborg-Drewitz-Hof 11\
+71034 Böblingen\
+Germany
+
+Email: [enis@digraphs.info](mailto:enis@digraphs.info)
+
+Responsible for the content (§ 18 Abs. 2 MStV): Ihsan Enis Olgac, address as above
+
+## About this website
+
+This blog is a free, non-commercial website about the Canonical Triple-Graph. The papers it refers to are published on [Zenodo](https://doi.org/10.5281/zenodo.17909390).
+
+## Links
+
+This website links to external websites. Their operators alone are responsible for their content.
+
+Last updated: January 2027.
