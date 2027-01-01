@@ -26,6 +26,17 @@ format:
     toc: false
     include-in-header:
       text: |
+        <script>
+          (function () {
+            var d = document.documentElement;
+            d.style.visibility = 'hidden';
+            function show() { d.style.visibility = ''; }
+            document.addEventListener('DOMContentLoaded', function () {
+              setTimeout(show, 80);
+            });
+            setTimeout(show, 1500);
+          })();
+        </script>
         <script data-goatcounter="https://ctg-blog.goatcounter.com/count"
                 async src="https://gc.zgo.at/count.js"></script>
     include-after-body:
