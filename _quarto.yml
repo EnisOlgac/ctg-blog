@@ -21,7 +21,7 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: default
     fontsize: 20px
     toc: false
     include-in-header:
