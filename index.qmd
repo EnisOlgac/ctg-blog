@@ -1,6 +1,6 @@
 ---
 title: "A Blueprint of the Integers"
-subtitle: "A closer look at the Canonical Triple-Graph: more human, less math."
+subtitle: "A closer look at the Canonical Triple-Graph: more prose, less math."
 listing:
   contents: posts
   sort: "date desc"
