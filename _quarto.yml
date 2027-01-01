@@ -27,4 +27,15 @@ format:
     include-in-header:
       text: |
         <script data-goatcounter="https://ctg-blog.goatcounter.com/count"
-                async src="https://gc.zgo.at/count.js"></script>        
+                async src="https://gc.zgo.at/count.js"></script>
+    include-after-body:
+      text: |
+        <div id="stats" style="text-align: center; margin: 2em 0;"></div>
+        <script>
+          var t = setInterval(function () {
+            if (window.goatcounter && window.goatcounter.visit_count) {
+              clearInterval(t);
+              window.goatcounter.visit_count({append: '#stats', path: 'TOTAL'});
+            }
+          }, 200);
+        </script>
