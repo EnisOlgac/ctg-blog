@@ -31,7 +31,7 @@ All three were already in the old drawing. You can see 13 and 53, both pointing 
 
 In the newer drawing, all three stand in one row under 5:
 
-![The beginning of the Canonical Triple-Graph. Each number points to its children. Red numbers are multiples of 3.](ctg-from-1.jpg){width=85% fig-align="center" fig-alt="A graph that starts with 1 at the upper left and grows downward and to the right. Under 5 stand 3, 13 and 53. Red numbers, such as 3, 21 and 69, have no children."}
+![The beginning of the Canonical Triple-Graph. Each number points to its children. Red numbers are multiples of 3.](ctg-from-1.jpg){width=100% fig-align="center" fig-alt="A graph that starts with 1 at the upper left and grows downward and to the right. Under 5 stand 3, 13 and 53. Red numbers, such as 3, 21 and 69, have no children."}
 
 The 3 is red because it is a multiple of 3, and multiples of 3 have no children. The other two have children of their own, and under each of them the same pattern begins again: 17, 69, 277 under 13, and 35, 141, 565 under 53. Every such triple has exactly one member where it stops and two where it goes on.
 
