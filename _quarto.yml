@@ -22,8 +22,9 @@ website:
 format:
   html:
     theme: cosmo
+    fontsize: 20px
     toc: false
     include-in-header:
       text: |
         <script data-goatcounter="https://ctg-blog.goatcounter.com/count"
-                async src="https://gc.zgo.at/count.js"></script>
+                async src="https://gc.zgo.at/count.js"></script>        
