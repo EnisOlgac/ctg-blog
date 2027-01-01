@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "A Blueprint of the Integers"
+  description: "A closer look at the Canonical Triple-Graph: more human, less math."
+  site-url: https://blog.digraphs.info
+  navbar:
+    left:
+      - text: Posts
+        href: index.qmd
+      - text: About
+        href: about.qmd
+    right:
+      - text: Paper
+        href: https://doi.org/10.5281/zenodo.17909390
+  page-footer:
+    left: "© Enis Olgac"
+    right: "[enis@digraphs.info](mailto:enis@digraphs.info)"
+
+format:
+  html:
+    theme: cosmo
+    toc: false

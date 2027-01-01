@@ -1,0 +1,11 @@
+---
+title: "A Blueprint of the Integers"
+subtitle: "A closer look at the Canonical Triple-Graph: more human, less math."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+page-layout: full
+---

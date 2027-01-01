@@ -1,0 +1,59 @@
+---
+title: "Until the Triples, It Was a Bunch of Paths"
+description: "How an upended tree became the Canonical Triple-Graph."
+author: "Enis Olgac"
+date: 2027-01-01
+categories: [CTG, Collatz]
+image: upended-tree.png
+lang: en-US
+---
+
+I first came across the Collatz problem in a private chat, in 2024, I think. The rule fits in one line: if a number is even, halve it; if it is odd, multiply it by 3 and add 1. The conjecture says that, wherever you start, you come to 1. Nobody has been able to prove it.
+
+When I looked at what had been written about it, my first impression was that the analytic approaches were not very effective. They treated the problem as something in motion. I saw nothing moving. The integers were there, before anyone starts to calculate. Everything was fixed, even the connections between them, which are given by a function. It was like a blueprint in which everything is already drawn. Nothing was dynamic.
+
+And, maybe most important, the papers were talking at best about *almost all* numbers. Almost all is never all.
+
+## An upended tree
+
+What I saw immediately was an upended tree, with 1 at its foot.
+
+![An early drawing. Solid arrows are single steps; dashed arrows jump from one odd number to the next.](upended-tree.png){fig-alt="A Collatz graph with the odd numbers 7, 11, 17, 13, 35, 53 and 5 leading down to 1 at the lower right. Even numbers stand in columns above the odd numbers."}
+
+I followed the paths, first step by step, then faster, jumping from odd to odd. I wrote papers with the word "proof" in the title. I also tried to build other structures, among them a grid of odd numbers, and started more than once. But until the triples emerged, it was a bunch of paths.
+
+## Three numbers side by side
+
+Take 3, 13, and 53. Each lies on its own path, and no path tells you that they are neighbors. But 13 is 4 · 3 + 1, and 53 is 4 · 13 + 1. All three belong to the same number, 5. They are its children, and they stand side by side.
+
+All three were already in the old drawing. You can see 13 and 53, both pointing to 5. The 3 is there too, under another name: 10, which is 3 · 3 + 1. In the same way, 40 is 3 · 13 + 1, and 160 is 3 · 53 + 1. So 10, 40, and 160 stand in the column above 5, each four times the one before. The triple was in the picture before I saw it as one. That came right after.
+
+In the newer drawing, all three stand in one row under 5:
+
+![The beginning of the Canonical Triple-Graph. Each number points to its children. Red numbers are multiples of 3.](ctg-from-1.jpg){fig-alt="A graph that starts with 1 at the upper left and grows downward and to the right. Under 5 stand 3, 13 and 53. Red numbers, such as 3, 21 and 69, have no children."}
+
+The 3 is red because it is a multiple of 3, and multiples of 3 have no children. The other two have children of their own, and under each of them the same pattern begins again: 17, 69, 277 under 13, and 35, 141, 565 under 53. Every such triple has exactly one member where it stops and two where it goes on.
+
+That is where the name comes from: the *Canonical Triple-Graph*, or CTG.
+
+## One structure
+
+The triples were the first thing that let me describe one structure for all the odd numbers, with the even numbers standing on them as pillars. On top of 5, for example, stand 10, 20, 40, 80, and so on, each twice the one below.
+
+The triple was a unification to infinity, and that made it extremely useful. It works in two directions.
+
+The triple itself is horizontal. The children of 5 never end: after 3, 13, 53 come 213, 853, 3413, and so on. But every next three repeat the pattern of the first three, so one triple shows how all the others go on.
+
+The other direction is downward. Every number that has children starts the same game again, with its own triples, and so do its children that have children, without end. It is similar to a fractal: wherever you look, you find the same pattern.
+
+I no longer had to follow anything. I could read the blueprint: the numbers are in their places, and so are the connections between them.
+
+Does all of it hang from 1? That is the Collatz question, and my paper does not decide it. Read on the structure alone, the answer is "not necessarily." But the structure is there either way, and it holds *all* the positive integers, not almost all.
+
+---
+
+*The full description, with proofs, is in the paper:* Enis Olgac, *The Canonical Triple-Graph*, [Zenodo](https://doi.org/10.5281/zenodo.17909390). *The link opens the latest version; this post is based on version 20.* *Where this post and the paper differ, the paper counts.*
+
+*Written with the help of Claude, an AI assistant. The ideas and the story are mine.*
+
+*Questions or remarks:* [enis@digraphs.info](mailto:enis@digraphs.info)

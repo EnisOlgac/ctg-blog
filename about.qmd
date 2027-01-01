@@ -1,0 +1,12 @@
+---
+title: "About"
+---
+
+My name is Enis Olgac. I am an independent researcher in Böblingen, Germany, and I work on directed graphs and on the structure of the integers.
+
+This blog takes a closer look at the Canonical Triple-Graph (CTG), with more of the story and less of the mathematics. The papers themselves, with definitions and proofs, are on Zenodo.
+
+- Paper: [The Canonical Triple-Graph on Zenodo](https://doi.org/10.5281/zenodo.17909390)
+- ORCID: [0009-0009-7560-6107](https://orcid.org/0009-0009-7560-6107)
+- GitHub: [EnisOlgac](https://github.com/EnisOlgac)
+- Email: [enis@digraphs.info](mailto:enis@digraphs.info)
