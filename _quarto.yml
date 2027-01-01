@@ -5,7 +5,7 @@ project:
 website:
   title: "A Blueprint of the Integers"
   description: "A closer look at the Canonical Triple-Graph: more human, less math."
-  site-url: https://blog.digraphs.info
+  site-url: https://ctg-blog.digraphs.info
   navbar:
     left:
       - text: Posts
