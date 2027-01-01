@@ -32,7 +32,7 @@ format:
             d.style.visibility = 'hidden';
             function show() { d.style.visibility = ''; }
             document.addEventListener('DOMContentLoaded', function () {
-              setTimeout(show, 80);
+              setTimeout(show, 200);
             });
             setTimeout(show, 1500);
           })();
