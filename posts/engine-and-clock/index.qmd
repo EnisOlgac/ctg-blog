@@ -9,7 +9,7 @@ lang: en-US
 draft: true
 ---
 
-In the [first post](../upended-tree/index.qmd) I wrote that the integers look to me like a blueprint in which everything is already drawn. This post is about how little it takes to read it. There is an engine, there is a clock, and that is all.
+In the [first post](../upended-tree/index.qmd){target="_blank"} I wrote that the integers look to me like a blueprint in which everything is already drawn. This post is about how little it takes to read it. There is an engine, there is a clock, and that is all.
 
 ## A second name
 

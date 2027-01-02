@@ -9,7 +9,7 @@ lang: en-US
 lightbox: true
 ---
 
-In the [first post](../upended-tree/index.qmd), the number 3 was in the old drawing all along, only under another name: 10. That was no coincidence. Every odd number has such a second name, and if we use only these names, the whole structure becomes simpler. I call it the *even-CTG*. It is the main framework of my paper, and it will be the framework of this blog.
+In the [first post](../upended-tree/index.qmd){target="_blank"}, the number 3 was in the old drawing all along, only under another name: 10. That was no coincidence. Every odd number has such a second name, and if we use only these names, the whole structure becomes simpler. I call it the *even-CTG*. It is the main framework of my paper, and it will be the framework of this blog.
 
 ## The second name
 
