@@ -19,7 +19,7 @@ And, maybe most important, the papers were talking at best about *almost all* nu
 
 What I saw immediately was an upended tree, with 1 at its foot.
 
-::: {#old-drawing}
+::: {#old-drawing style="scroll-margin-top: 100px;"}
 ![An early drawing. Solid arrows are single steps; dashed arrows jump from one odd number to the next.](upended-tree.png){width=55% fig-align="center" fig-alt="A Collatz graph with the odd numbers 7, 11, 17, 13, 35, 53 and 5 leading down to 1 at the lower right. Even numbers stand in columns above the odd numbers."}
 :::
 
