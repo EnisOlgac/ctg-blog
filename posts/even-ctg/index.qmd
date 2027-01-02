@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Every Odd Has a Second Name"
 description: "The even-CTG: the same numbers, the same connections, and only 2 and 4 to remember."
 author: "Enis Olgac"
@@ -70,7 +70,7 @@ and the numbers in bold are the nodes of 17, 69, and 277, the children of 13.
 
 So every parent carries the names of its children on its own pillar, at every second place. In a 2-block they begin at the first place, in a 0-block at the second. That is the whole difference between the two.
 
-You can see this in [the old drawing in the first post](../upended-tree/index.qmd#old-drawing). The column above 5 reads 10, 20, 40, 80, 160, and the nodes among them are the yellow ones: 10, 40, and 160. This is exactly how I discovered the even-CTG. The children of 5 were already standing there, under their second names.
+You can see this in [the old drawing in the first post](../upended-tree/index.qmd#old-drawing){target="_blank"}. The column above 5 reads 10, 20, 40, 80, 160, and the nodes among them are the yellow ones: 10, 40, and 160. This is exactly how I discovered the even-CTG. The children of 5 were already standing there, under their second names.
 
 ## The one exception
 

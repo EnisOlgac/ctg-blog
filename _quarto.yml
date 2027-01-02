@@ -15,6 +15,7 @@ website:
     right:
       - text: Paper
         href: https://doi.org/10.5281/zenodo.17909390
+        target: _blank
   page-footer:
     left: "© Enis Olgac"
     center:
@@ -29,6 +30,7 @@ format:
     theme: default
     fontsize: 20px
     toc: false
+    link-external-newwindow: true
     include-in-header:
       text: |
         <script>
